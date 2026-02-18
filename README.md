@@ -49,4 +49,5 @@ def Gustiki(coffee):
 
 - If you are here in a more 'abstract-nonsensical' mood, my [Academical-CV 📄](https://drive.google.com/file/d/1ISOH03NstZXhgbgrrganiFthaq6WoIOR/view?usp=sharing) could be more interesting.
     
-- Also you can take a look at my  [undergraduate thesis 📖](https://drive.google.com/file/d/1ftZXUWpnmFo_eC72J0amBftxGZirc-5C/view?usp=sharing), feel free to comment any doubt or typing errors you find.
+- Also you can take a look at my  [Undergraduate Thesis: "Einstein Metrics and the Geometry of the Complex Monge-Àmpere Equation"](https://drive.google.com/file/d/1F2JZyXoNfpKu6grPR9Z2LmZjaPEBsnPO/view?usp=sharing), feel free to comment any doubt or typing errors you find.
+- I have some more recent work, in these two articles I reviewed and expanded some Complex and Symplectic Geometry Topics that I worked on my Masters [Research Seminar: "On Symplectic Invariants, From Classical Invariants to the Hofer-Zehnder Capacity](https://drive.google.com/file/d/1F2JZyXoNfpKu6grPR9Z2LmZjaPEBsnPO/view?usp=sharing), and also a small research project from my Symplectic Geometry course that was motivated by my liking of Complex Geometry [Symplectic Reduction for Kähler and Hyperkähler Manifolds](https://drive.google.com/file/d/1aRKs6HNYyBk4oQN0xOTWHk_wViTmGzqG/view?usp=sharing)
